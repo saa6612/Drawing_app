@@ -1,0 +1,16 @@
+C:\Users\vulpe\source\repos\Drawing app\Drawing app\bin\Debug\net10.0-windows\Drawing app.exe
+C:\Users\vulpe\source\repos\Drawing app\Drawing app\bin\Debug\net10.0-windows\Drawing app.deps.json
+C:\Users\vulpe\source\repos\Drawing app\Drawing app\bin\Debug\net10.0-windows\Drawing app.runtimeconfig.json
+C:\Users\vulpe\source\repos\Drawing app\Drawing app\bin\Debug\net10.0-windows\Drawing app.dll
+C:\Users\vulpe\source\repos\Drawing app\Drawing app\bin\Debug\net10.0-windows\Drawing app.pdb
+C:\Users\vulpe\source\repos\Drawing app\Drawing app\obj\Debug\net10.0-windows\Drawing_app.DrawingForm.resources
+C:\Users\vulpe\source\repos\Drawing app\Drawing app\obj\Debug\net10.0-windows\Drawing app.csproj.GenerateResource.cache
+C:\Users\vulpe\source\repos\Drawing app\Drawing app\obj\Debug\net10.0-windows\Drawing app.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vulpe\source\repos\Drawing app\Drawing app\obj\Debug\net10.0-windows\Drawing app.AssemblyInfoInputs.cache
+C:\Users\vulpe\source\repos\Drawing app\Drawing app\obj\Debug\net10.0-windows\Drawing app.AssemblyInfo.cs
+C:\Users\vulpe\source\repos\Drawing app\Drawing app\obj\Debug\net10.0-windows\Drawing app.csproj.CoreCompileInputs.cache
+C:\Users\vulpe\source\repos\Drawing app\Drawing app\obj\Debug\net10.0-windows\Drawing app.dll
+C:\Users\vulpe\source\repos\Drawing app\Drawing app\obj\Debug\net10.0-windows\refint\Drawing app.dll
+C:\Users\vulpe\source\repos\Drawing app\Drawing app\obj\Debug\net10.0-windows\Drawing app.pdb
+C:\Users\vulpe\source\repos\Drawing app\Drawing app\obj\Debug\net10.0-windows\Drawing app.genruntimeconfig.cache
+C:\Users\vulpe\source\repos\Drawing app\Drawing app\obj\Debug\net10.0-windows\ref\Drawing app.dll
